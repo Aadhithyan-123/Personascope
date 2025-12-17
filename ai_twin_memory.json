@@ -1,0 +1,216 @@
+{
+    "name": "Nanthini",
+    "memories": [
+        {
+            "user_input": "i am nanthini",
+            "response": "That\u2019s an interesting thought!"
+        },
+        {
+            "user_input": "/usr/local/bin/python3 /Users/nanthinik/Desktop/neuroverge_project/ai_models/ai_twin.py",
+            "response": "I need to think about that more."
+        },
+        {
+            "user_input": "how are you",
+            "response": "You're quite interesting. Tell me more about yourself!"
+        },
+        {
+            "user_input": "hi",
+            "response": "Hmm... let me think about that.",
+            "emotion": 0.0
+        },
+        {
+            "user_input": "i am so much interested in becoming a data scientist",
+            "response": "That sounds positive! Tell me more.",
+            "emotion": 0.35
+        },
+        {
+            "user_input": "can you give some suggestion on data scientist",
+            "response": "Hmm... let me think about that.",
+            "emotion": 0.0
+        },
+        {
+            "user_input": "/usr/local/bin/python3 /Users/nanthinik/Desktop/neuroverge_project/ai_models/ai_twin.py",
+            "response": "Hmm... let me think about that.",
+            "emotion": 0.0
+        },
+        {
+            "user_input": "no",
+            "response": "Hmm... let me think about that.",
+            "emotion": 0.0
+        },
+        {
+            "user_input": "hi ,i am nanthini",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "my name is nanthini",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "tell my name ",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "what is my name",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "/Users/nanthinik/Desktop/neuroverge_project/.venv/bin/python /Users/nanthinik/Desktop/neuroverge_project/backend/ai_twin1.py",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "hi",
+            "response": "I found this about hi: HI or Hi may refer to:...",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "ii am nanthini",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "who i am ?",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "hi",
+            "response": "I found this about hi: HI or Hi may refer to:...",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "hello",
+            "response": "I found this about hello: Hello is a salutation or greeting in the English language. It is first attested in writing from 1826....",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "hi",
+            "response": "I found this about hi: HI or Hi may refer to:...",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "hello",
+            "response": "I found this about hello: Hello is a salutation or greeting in the English language. It is first attested in writing from 1826....",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "data science",
+            "response": "I found this about data science: Data science is an interdisciplinary academic field that uses statistics, scientific computing, scientific methods, processing, scientific visualization, algorithms and systems to extract or extrapolate knowledge from potentially noisy, structured, or unstructured data. \nData science also integrates...",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "what you think about me",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "i am an engineering student studying artificial intelligence and data science in vels university.my age is 20.",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "negative"
+        },
+        {
+            "user_input": "tell me what am i studying",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "/Users/nanthinik/Desktop/neuroverge_project/.venv/bin/python /Users/nanthinik/Desktop/neuroverge_project/backend/ai_twin1.py",
+            "response": "I don't know much about that, but I'm here to chat!",
+            "mood": "neutral"
+        },
+        {
+            "user_input": "hi",
+            "response": "I found this about hi: HI or Hi may refer to:...",
+            "mood": "neutral"
+        }
+    ],
+    "personality": "neutral",
+    "user_data": {
+        "name": "Nanthini"
+    },
+    "user_info": {},
+    "conversation_history": [
+        "hi",
+        "i am nanthini",
+        "i amygdxvb",
+        "/Users/nanthinik/Desktop/neuroverge_project/.venv/bin/python /Users/nanthinik/Desktop/neuroverge_project/backend/ai_twin1.py",
+        "hi",
+        "hi",
+        "hello",
+        "jjjjjjjjjjjjj",
+        "hi",
+        "i am happy today",
+        "i want to cry now",
+        "because i am suffering from failures",
+        "hi",
+        "i li love you",
+        "oh my god ",
+        "HI",
+        "TELL ABOUT YOURSELF",
+        "GUESS WHO I AM",
+        "II AM................",
+        "I WANNA DIE",
+        "I DONT LIKE IT"
+    ],
+    "conversations": [
+        "hello",
+        "i am nanthini",
+        "i know you",
+        "you are an ai twin right???",
+        "/users/nanthinik/desktop/neuroverge_project/.venv/bin/python /users/nanthinik/desktop/neuroverge_project/backend/app.py/ai_twin1.py",
+        "hi",
+        "i am nanthini",
+        "what about you ??",
+        "telll about yourself",
+        "hi",
+        "i want a suggestion",
+        "/users/nanthinik/desktop/neuroverge_project/.venv/bin/python /users/nanthinik/desktop/neuroverge_project/backend/app.py/ai_twin1.py",
+        "hi",
+        "hi",
+        "hi",
+        "hi",
+        "hi",
+        "hi",
+        "hello",
+        "dont call me relief",
+        "hi",
+        "hi",
+        "i am stressed today",
+        "i want to do an asssignment today",
+        "tell me about data science",
+        "give info about robots",
+        "hi",
+        "tell me about robots",
+        "i want you",
+        "hi",
+        "omg",
+        "cetfuhbni",
+        "nnnnnnnn",
+        "lllll",
+        "no",
+        "hi",
+        "i need you",
+        "nnnn",
+        "tell me about robots"
+    ],
+    "default_user": {
+        "name": "User",
+        "messages": [
+            "hi",
+            "hi",
+            "hi",
+            "i am nanthini",
+            "HI",
+            "HI",
+            "HI",
+            "hi",
+            "my day is so nice ",
+            "my day is so nice today ifinally completed you my ai twin project"
+        ]
+    }
+}
